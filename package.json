@@ -1,0 +1,21 @@
+{
+  "name": "boat-racing-webgpu",
+  "version": "1.0.0",
+  "description": "A boat racing game using WebGPU and TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc && vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "@webgpu/types": "^0.1.40",
+    "gl-matrix": "^3.4.3"
+  }
+}
